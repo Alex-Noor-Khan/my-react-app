@@ -1,0 +1,38 @@
+export const investorComplaints = [
+  {
+    rowNo: 1,
+    visitName: "REZOANUR RAHMAN",
+    visitEmail: "arnab.rezoanur2003@gmail.com",
+    visitMobileNumber: "01711111111",
+    visitMessage: "Hello, LBSL, I would like to know the details of BB's IRIDPNFL socio economic development sukuk...",
+    sendTime: "27/01/2026 18:17:01",
+    status: "pending",
+    assignedPerson: "Rahim",
+    source: "Web",
+    actionTime: "",
+  },
+  {
+    rowNo: 2,
+    visitName: "MD ANWARUL HAQUE",
+    visitEmail: "raselmyn@yahoo.com",
+    visitMobileNumber: "01822222222",
+    visitMessage: "I need assistance with my account.",
+    sendTime: "25/01/2026 13:11:04",
+    status: "pending",
+    assignedPerson: "Karim",
+    source: "Mobile",
+    actionTime: "",
+  },
+  {
+    rowNo: 3,
+    visitName: "Md.Salauddin",
+    visitEmail: "salauddindysin@gmail.com",
+    visitMobileNumber: "01933333333",
+    visitMessage: "Please Check My Dividend",
+    sendTime: "21/01/2026 18:32:12",
+    status: "pending",
+    assignedPerson: "Jabbar",
+    source: "Email",
+    actionTime: "",
+  }
+];
